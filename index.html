@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name | Researcher in Your Field</title>
-  <meta name="description" content="Personal website of Your Name, PhD student in Your Field at Your University.">
+  <title>Henry Bonilla | PhD student, sex chromosome evolution</title>
+  <meta name="description" content="Personal website of Henry Bonilla, PhD student studying sex chromosome evolution and regulation in Drosophila.">
 
   <!-- Optional web fonts. Remove these three lines and the site falls back to system fonts. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,23 +48,36 @@
 
     .wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
 
-    /* Name on the left, big photo on the right */
-    header { padding: 4rem 0 3rem; }
+    /* Big background image behind the name and photo.
+       REPLACE: save your image as background.jpg in the same folder as this file. */
+    header {
+      color: #fff;
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      padding: 4rem 0;
+      background:
+        linear-gradient(90deg, rgba(10, 18, 24, 0.88) 0%, rgba(10, 18, 24, 0.5) 100%),
+        #1c2530 url("background.png") center / cover no-repeat;
+    }
     header .wrap {
+      width: 100%;
       display: grid;
       grid-template-columns: 1fr minmax(16rem, 22rem);
       gap: 3rem;
       align-items: center;
     }
     h1 { font-size: clamp(2.25rem, 6vw, 3.5rem); line-height: 1.1; margin: 0 0 0.75rem; letter-spacing: -0.015em; }
-    .role { font-family: var(--sans); font-size: 1.1rem; color: var(--muted); margin: 0; line-height: 1.5; }
+    .role { font-family: var(--sans); font-size: 1.1rem; color: #d3dde4; margin: 0; line-height: 1.5; }
     .links { font-family: var(--sans); font-size: 0.95rem; margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+    header a { color: #bfeaf0; }
+    header a:focus-visible { outline-color: #fff; }
 
-    .photo { margin: 0; background: var(--accent-soft); border-radius: 6px; overflow: hidden; aspect-ratio: 4 / 5; }
+    .photo { margin: 0; background: rgba(255, 255, 255, 0.12); border-radius: 6px; overflow: hidden; aspect-ratio: 4 / 5; border: 2px solid rgba(255, 255, 255, 0.85); }
     .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
     /* About */
-    main section { padding: 2.25rem 0 4rem; border-top: 1px solid var(--line); }
+    main section { padding: 3rem 0 4rem; }
     h2 { font-family: var(--sans); font-size: 1.35rem; margin: 0 0 1rem; }
     .about { max-width: 42rem; }
     p { margin: 0 0 1rem; }
@@ -73,9 +86,11 @@
 
     /* On narrow screens the photo goes above the name */
     @media (max-width: 44rem) {
-      header { padding-top: 2rem; }
+      header { min-height: 0; padding: 2.5rem 0; background:
+        linear-gradient(0deg, rgba(10, 18, 24, 0.88), rgba(10, 18, 24, 0.7)),
+        #1c2530 url("background.jpg") center / cover no-repeat; }
       header .wrap { grid-template-columns: 1fr; gap: 1.75rem; }
-      .photo { order: -1; max-width: 22rem; }
+      .photo { order: -1; max-width: 18rem; }
     }
   </style>
 </head>
@@ -84,20 +99,20 @@
   <header>
     <div class="wrap">
       <div>
-        <h1>Henry Bonilla Bruno</h1>
-        <p class="role">PhD student in Biology-Genetics<br>Department of Genetics and Evolutionary Biology, Bioscience Institute, University of São Paulo</p>
+        <h1>Henry Bonilla</h1>
+        <p class="role">PhD student in Genetics and Evolutionary Biology<br>Institute of Biosciences, University of São Paulo</p>
         <div class="links">
           <a href="mailto:you@university.edu">Email</a>
           <a href="cv.pdf">CV (PDF)</a>
-          <a href="https://scholar.google.com/citations?user=nL9yfMUAAAAJ&hl=es">Google Scholar</a>
+          <a href="https://scholar.google.com/">Google Scholar</a>
           <a href="https://orcid.org/">ORCID</a>
           <a href="https://github.com/your-username">GitHub</a>
         </div>
       </div>
 
-      <!-- REPLACE: save your photo as profile.jpg in the same folder as this file. -->
+      <!-- REPLACE: save your portrait as profile.jpg in the same folder as this file. -->
       <figure class="photo">
-        <img src="profile.jpg" alt="Portrait of Your Name" onerror="this.style.display='none'">
+        <img src="profile.jpg" alt="Portrait of Henry Bonilla" onerror="this.style.display='none'">
       </figure>
     </div>
   </header>
@@ -105,15 +120,16 @@
   <main class="wrap">
     <section id="about" class="about">
       <h2>About</h2>
-      <p>I am a PhD student in the lab of <a href="http://vibranovskilab.com/">Prof. Maria Vibranovski</a>. Males and females differ in many ways, even though we share most of our genome. The main exception is the sex chromosomes. I am interested in how sex chromosomes evolve and how they are regulated across sexes and tissues. Currently, I focus on male spermatogenesis. My work combines DNA and RNA in situ hybridization with single-cell transcriptomics (carried out in the lab of <a href="https://profiles.cardiff.ac.uk/staff/white-cooperh">Prof. Helen White-Cooper</a>) to understand how a younger X chromosome is regulated during <em>Drosophila</em> spermatogenesis.</p>
+      <p>I am a PhD student in the lab of <a href="http://vibranovskilab.com/">Prof. Maria Vibranovski</a>. Males and females differ in many ways, even though we share most of our genome. The main exception is the sex chromosomes. I am interested in how sex chromosomes evolve and how they are regulated across sexes and tissues. Currently, I focus on male spermatogenesis. My work combines DNA and RNA in situ hybridization with single-cell transcriptomics (carried out in the lab of <a href="https://profiles.cardiff.ac.uk/staff/white-cooperh">Prof. Helen White-Cooper</a> at Cardiff University) to understand how a younger X chromosome is regulated during <em>Drosophila</em> spermatogenesis.</p>
 
       <p>Before this, I completed my Master's degree in Bioinformatics at the University of São Paulo (USP), where I designed and validated an Oligopaint library for the neo-sex chromosomes of <em>Drosophila miranda</em> to study chromosome territories during spermatogenesis. I am originally from Peru, where my scientific journey began at the National University of San Marcos under the supervision of Prof. Alberto López and Prof. Mary Siles. They sparked my interest in chromosomes and biodiversity. At that time, we dreamed of doing DNA in situ hybridization on the chromosomes of native Peruvian plants. They eventually achieved it, and I later did the same in <em>Drosophila</em>.</p>
 
       <p>Outside the lab, I enjoy eating chocolate ice cream and cake, reading books, and watching films, a passion I owe to my partner, who introduced me to the world of cinema.</p>
     </section>
   </main>
+
   <footer>
-    <div class="wrap">© 2026 Your Name</div>
+    <div class="wrap">© 2026 Henry Bonilla</div>
   </footer>
 
 </body>
