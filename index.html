@@ -1,7 +1,120 @@
-<HTML>
-<Head>
-  <title> phD(c) Henry Bonilla Bruno </title>
-</Head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Researcher in Your Field</title>
+  <meta name="description" content="Personal website of Your Name, PhD student in Your Field at Your University.">
 
-<Body> Welcome! </Body>
-  </HTML>
+  <!-- Optional web fonts. Remove these three lines and the site falls back to system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f6f8f9;
+      --ink: #1c2530;
+      --muted: #5a6672;
+      --line: #d5dce1;
+      --accent: #0b6b78;
+      --accent-soft: #e0f0f2;
+      --serif: "Literata", Georgia, "Times New Roman", serif;
+      --sans: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12181d;
+        --ink: #e4e9ed;
+        --muted: #9aa6b0;
+        --line: #2b343c;
+        --accent: #5ec2cf;
+        --accent-soft: #1a2c31;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+    .wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* Name on the left, big photo on the right */
+    header { padding: 4rem 0 3rem; }
+    header .wrap {
+      display: grid;
+      grid-template-columns: 1fr minmax(16rem, 22rem);
+      gap: 3rem;
+      align-items: center;
+    }
+    h1 { font-size: clamp(2.25rem, 6vw, 3.5rem); line-height: 1.1; margin: 0 0 0.75rem; letter-spacing: -0.015em; }
+    .role { font-family: var(--sans); font-size: 1.1rem; color: var(--muted); margin: 0; line-height: 1.5; }
+    .links { font-family: var(--sans); font-size: 0.95rem; margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+
+    .photo { margin: 0; background: var(--accent-soft); border-radius: 6px; overflow: hidden; aspect-ratio: 4 / 5; }
+    .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+    /* About */
+    main section { padding: 2.25rem 0 4rem; border-top: 1px solid var(--line); }
+    h2 { font-family: var(--sans); font-size: 1.35rem; margin: 0 0 1rem; }
+    .about { max-width: 42rem; }
+    p { margin: 0 0 1rem; }
+
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; font-family: var(--sans); font-size: 0.875rem; color: var(--muted); }
+
+    /* On narrow screens the photo goes above the name */
+    @media (max-width: 44rem) {
+      header { padding-top: 2rem; }
+      header .wrap { grid-template-columns: 1fr; gap: 1.75rem; }
+      .photo { order: -1; max-width: 22rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div>
+        <h1>Your Name</h1>
+        <p class="role">PhD student in Your Field<br>Department of Your Department, Your University</p>
+        <div class="links">
+          <a href="mailto:you@university.edu">Email</a>
+          <a href="cv.pdf">CV (PDF)</a>
+          <a href="https://scholar.google.com/citations?user=nL9yfMUAAAAJ&hl=es">Google Scholar</a>
+          <a href="https://orcid.org/">ORCID</a>
+          <a href="https://github.com/your-username">GitHub</a>
+        </div>
+      </div>
+
+      <!-- REPLACE: save your photo as profile.jpg in the same folder as this file. -->
+      <figure class="photo">
+        <img src="profile.jpg" alt="Portrait of Your Name" onerror="this.style.display='none'">
+      </figure>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>I am a PhD student in the lab of <a href="http://vibranovskilab.com/">Prof. Maria Vibranovski</a>. Males and females differ in many ways, even though we share most of our genome. The main exception is the sex chromosomes. I am interested in how sex chromosomes evolve and how they are regulated across sexes and tissues. Currently, I focus on male spermatogenesis. My work combines DNA and RNA in situ hybridization with single-cell transcriptomics to understand how a younger X chromosome is regulated during <em>Drosophila</em> spermatogenesis.</p>
+
+      <p>Before this, I completed my Master's degree in Bioinformatics at the University of São Paulo (USP), where I designed and validated an Oligopaint library for the neo-sex chromosomes of <em>Drosophila miranda</em> to study chromosome territories during spermatogenesis. I am originally from Peru, where my scientific journey began at the National University of San Marcos under the supervision of Prof. Alberto López and Prof. Mary Siles. They sparked my interest in chromosomes and biodiversity. At that time, we dreamed of doing DNA in situ hybridization on the chromosomes of native Peruvian plants. They eventually achieved it, and I later did the same in <em>Drosophila</em>.</p>
+
+      <p>Outside the lab, I enjoy eating chocolate ice cream and cake, reading books, and watching films, a passion I owe to my partner, who introduced me to the world of cinema.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">© 2026 Your Name</div>
+  </footer>
+
+</body>
+</html>
